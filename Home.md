@@ -1,1 +1,2 @@
-Welcome to the minesweeper-run wiki!
+Projekto idėja:
+Unity realaus laiko kūrimo platformos aplinkoje sukurtas žaidimas. Pasižymintis dvimatės grafikos ir izometrinės perspektyvos vaizdu. Paremtas populiaraus žaidimo ,,Išminuotojas“ logika. Žaidimo tikslas per užminuotą lauką nueiti iki bokšto (lygio pabaigą žyminčio objekto), neužkliudžius nė vienos minos. Žemėlapyje be minų lauko gali pasitaikyti ir kitokių kliūčių tokių kaip upės, per kurias galima persikelti tik tiltais, kalnai, kuriuos reikia apeiti.
